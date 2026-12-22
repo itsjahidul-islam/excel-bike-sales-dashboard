@@ -1,5 +1,4 @@
 # excel-bike-sales-dashboard
-# Bike Sales Dashboard (Excel)
 
 <img width="621" height="510" alt="dashboard png" src="https://github.com/user-attachments/assets/c34bc418-f73d-4dc8-b09b-f6ce20398e4f" />
 
